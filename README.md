@@ -1,0 +1,1 @@
+gcpilot release apk
